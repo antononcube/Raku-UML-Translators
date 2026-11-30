@@ -5,16 +5,16 @@ use v6;
 #============================================================
 
 #| Meta types for classes
-my $classTypes = <Perl6::Metamodel::ClassHOW>;
+my $classTypes = <Metamodel::ClassHOW>;
 
 #| Meta types for grammars
-my $grammarTypes = <Perl6::Metamodel::GrammarHOW>;
+my $grammarTypes = <Metamodel::GrammarHOW>;
 
 #| Meta types for roles
-my $roleTypes = <Perl6::Metamodel::CurriedRoleHOW Perl6::Metamodel::ConcreteRoleHOW Perl6::Metamodel::RolePunning Perl6::Metamodel::RoleContainer Perl6::Metamodel::ParametricRoleGroupHOW>;
+my $roleTypes = <Metamodel::CurriedRoleHOW Metamodel::ConcreteRoleHOW Metamodel::RolePunning Metamodel::RoleContainer Metamodel::ParametricRoleGroupHOW>;
 
 #| Meta types for packages / name-spaces
-my $nameSpaceTypes = <Perl6::Metamodel::PackageHOW Perl6::Metamodel::GrammarHOW>;
+my $nameSpaceTypes = <Metamodel::PackageHOW Metamodel::GrammarHOW>;
 
 
 #============================================================
