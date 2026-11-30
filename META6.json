@@ -1,28 +1,24 @@
 {
-  "name": "UML::Translators",
-  "description": "A package for translating code to UML specifications and UML specifications to code.",
-  "version": "0.1.7",
-  "perl": "6.d",
-  "authors": [
-    "Anton Antonov"
-  ],
-  "auth": "zef:antononcube",
-  "depends": [],
-  "build-depends": [],
-  "test-depends": [],
-  "provides": {
-    "UML::Translators": "lib/UML/Translators.rakumod"
-  },
-  "resources": [],
-  "license": "Artistic-2.0",
-  "tags": [
-    "PlantUML",
-    "UML",
-    "code processing",
-    "introspection",
-    "translation",
-    "translator"
-  ],
-  "api": "1",
-  "source-url": "https://github.com/antononcube/Raku-UML-Translators"
+    "name": "UML::Translators",
+    "description": "A package for translating code to UML specifications and UML specifications to code.",
+    "version": "0.1.8",
+    "authors": [
+        "Anton Antonov"
+    ],
+    "auth": "zef:antononcube",
+    "build-depends": [],
+    "provides": {
+        "UML::Translators": "lib/UML/Translators.rakumod"
+    },
+    "license": "Artistic-2.0",
+    "tags": [
+        "PlantUML",
+        "UML",
+        "code processing",
+        "introspection",
+        "translation",
+        "translator"
+    ],
+    "api": "1",
+    "source-url": "https://github.com/antononcube/Raku-UML-Translators"
 }
