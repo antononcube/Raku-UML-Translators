@@ -4,17 +4,23 @@ use v6;
 # Meta types
 #============================================================
 
+my Bool:D $addPerl6 = !( $*VM.config<versionmajor>.Int ≥ 2026 && $*VM.config<versionminor>.Int > 11 );
+
 #| Meta types for classes
 my $classTypes = <Metamodel::ClassHOW>;
+$classTypes = $classTypes.map('Perl6::' ~ *).Array if $addPerl6;
 
 #| Meta types for grammars
 my $grammarTypes = <Metamodel::GrammarHOW>;
+$grammarTypes = $grammarTypes.map('Perl6::' ~ *).Array if $addPerl6;
 
 #| Meta types for roles
 my $roleTypes = <Metamodel::CurriedRoleHOW Metamodel::ConcreteRoleHOW Metamodel::RolePunning Metamodel::RoleContainer Metamodel::ParametricRoleGroupHOW>;
+$roleTypes = $roleTypes.map('Perl6::' ~ *).Array if $addPerl6;
 
 #| Meta types for packages / name-spaces
 my $nameSpaceTypes = <Metamodel::PackageHOW Metamodel::GrammarHOW>;
+$nameSpaceTypes = $nameSpaceTypes.map('Perl6::' ~ *).Array if $addPerl6;
 
 
 #============================================================
